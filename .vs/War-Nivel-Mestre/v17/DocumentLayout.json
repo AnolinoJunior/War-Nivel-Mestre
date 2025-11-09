@@ -1,0 +1,47 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anoli\\Desktop\\Faculdade-Estrutura de dados\\War-Nivel-Mestre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B68215E9-C407-490C-9D7E-D3F9D483E5B5}|War-Nivel-Mestre\\War-Nivel-Mestre.vcxproj|C:\\Users\\anoli\\Desktop\\Faculdade-Estrutura de dados\\War-Nivel-Mestre\\War-Nivel-Mestre\\War-Nivel-Mestre.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B68215E9-C407-490C-9D7E-D3F9D483E5B5}|War-Nivel-Mestre\\War-Nivel-Mestre.vcxproj|solutionrelative:War-Nivel-Mestre\\War-Nivel-Mestre.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 339,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 61,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "War-Nivel-Mestre.cpp",
+              "DocumentMoniker": "C:\\Users\\anoli\\Desktop\\Faculdade-Estrutura de dados\\War-Nivel-Mestre\\War-Nivel-Mestre\\War-Nivel-Mestre.cpp",
+              "RelativeDocumentMoniker": "War-Nivel-Mestre\\War-Nivel-Mestre.cpp",
+              "ToolTip": "C:\\Users\\anoli\\Desktop\\Faculdade-Estrutura de dados\\War-Nivel-Mestre\\War-Nivel-Mestre\\War-Nivel-Mestre.cpp",
+              "RelativeToolTip": "War-Nivel-Mestre\\War-Nivel-Mestre.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAANcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T12:03:10.799Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
